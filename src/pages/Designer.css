@@ -1,0 +1,630 @@
+/* ==========================================
+   1. GLOBAL & CONTAINER STYLES
+   ========================================== */
+.designer-container {
+  min-height: 100vh;
+  background-color: #0b0f19;
+  color: #f8fafc;
+  padding: 24px 40px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.designer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 30px;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #94a3b8;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.designer-header .brand h2 {
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.designer-header .brand span {
+  color: #8b5cf6;
+}
+
+.designer-header .icon {
+  color: #8b5cf6;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  font-size: 0.9rem;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+/* ==========================================
+   2. MAIN WORKSPACE GRID & CARDS
+   ========================================== */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 30px;
+}
+
+.card {
+  background: rgba(18, 24, 40, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 28px;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #a78bfa;
+}
+
+.section-subtitle {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8b5cf6;
+  margin: 20px 0 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 6px;
+}
+
+/* ==========================================
+   3. AI ASSISTANT BLUE HEADER & OUTPUT STYLES
+   ========================================== */
+.ai-assistant-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid #3b82f6;
+  color: #60a5fa;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.ai-assistant-header .ai-badge {
+  background: #3b82f6;
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+/* Output Data Tables (Size Chart & Multi-Material Specs) */
+.output-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.output-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.output-table th {
+  background: rgba(30, 41, 59, 0.8);
+  color: #38bdf8;
+  padding: 10px 14px;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.output-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: #e2e8f0;
+}
+
+.output-table tr:last-child td {
+  border-bottom: none;
+}
+
+.output-table tr:hover td {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Multi-Material Fabric Tag Pills */
+.material-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.material-tag {
+  background: rgba(139, 92, 246, 0.2);
+  border: 1px solid rgba(139, 92, 246, 0.5);
+  color: #c4b5fd;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.72rem;
+}
+
+/* ==========================================
+   4. FORM & INPUT STYLES
+   ========================================== */
+.form-row {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.form-row.three-col {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.form-row.four-col {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.input-group input, 
+.input-group select {
+  padding: 10px 12px;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: white;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.input-group input:focus, 
+.input-group select:focus {
+  border-color: #8b5cf6;
+}
+
+.generate-btn {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.generate-btn:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   5. RESULTS & FABRIC COST ESTIMATOR
+   ========================================== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 380px;
+  text-align: center;
+  color: #64748b;
+  padding: 0 20px;
+}
+
+.empty-icon {
+  margin-bottom: 16px;
+  color: #475569;
+}
+
+.results-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.result-badge {
+  align-self: flex-start;
+  background: rgba(139, 92, 246, 0.2);
+  border: 1px solid #8b5cf6;
+  color: #c4b5fd;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.analysis-box {
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px dashed rgba(139, 92, 246, 0.4);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.analysis-box h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.9rem;
+  color: #c4b5fd;
+}
+
+.best-fabric-highlight .fabric-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #38bdf8;
+  margin: 0 0 4px 0;
+}
+
+.best-fabric-highlight .fabric-reason {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.result-item {
+  background: rgba(15, 23, 42, 0.6);
+  padding: 14px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.result-item span {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+
+.result-item strong {
+  font-size: 1.05rem;
+  color: #f8fafc;
+}
+
+.accent-text {
+  color: #a78bfa !important;
+}
+
+.cost-calculator-section {
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.cost-calculator-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 14px 0;
+  font-size: 0.9rem;
+  color: #f8fafc;
+}
+
+.fabric-selector-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.fabric-card {
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.fabric-card.active {
+  border-color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.15);
+}
+
+.fabric-card strong {
+  display: block;
+  font-size: 0.82rem;
+}
+
+.fabric-card p {
+  margin: 0;
+  font-size: 0.72rem;
+  color: #94a3b8;
+}
+
+.radio-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #64748b;
+}
+
+.fabric-card.active .radio-dot {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+}
+
+.cost-summary {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.summary-line.total {
+  font-size: 1rem;
+  color: #fff;
+  border-top: 1px dashed rgba(255, 255, 255, 0.1);
+  padding-top: 10px;
+  margin-top: 4px;
+}
+
+.price-tag {
+  color: #4ade80 !important;
+  font-size: 1.2rem !important;
+}
+
+/* ==========================================
+   6. DESIGNER STUDIO & SELECTION CHIPS
+   ========================================== */
+.designer-studio {
+  padding: 24px;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.designer-card {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.audience-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #262626;
+  padding-bottom: 12px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: 1px solid #333;
+  color: #a3a3a3;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active, 
+.tab-btn:hover {
+  background: #facc15;
+  color: #000;
+  border-color: #facc15;
+}
+
+.garment-chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.garment-chip {
+  background: #1f1f1f;
+  border: 1px solid #333;
+  color: #e5e5e5;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.garment-chip.selected {
+  background: #e11d48;
+  color: #fff;
+  border-color: #e11d48;
+}
+
+.prompt-input {
+  width: 100%;
+  background: #0a0a0a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  padding: 12px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.upload-dropzone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #1a1a1a;
+  border: 1px dashed #444;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  color: #a3a3a3;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.upload-dropzone:hover {
+  border-color: #facc15;
+  color: #fff;
+}
+
+.image-preview-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1f1f1f;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+  border: 1px solid #333;
+}
+
+.preview-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+}
+
+.thumb-preview {
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.remove-file-btn {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+}
+
+.generate-studio-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  background: #facc15;
+  color: #000;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.generate-studio-btn:hover {
+  opacity: 0.9;
+}
+
+/* ==========================================
+   7. RESPONSIVE BREAKPOINTS
+   ========================================== */
+@media (max-width: 1024px) {
+  .workspace-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .designer-container,
+  .designer-studio {
+    padding: 16px;
+  }
+
+  .form-row.three-col,
+  .form-row.four-col,
+  .fabric-selector-grid,
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,17 @@
+import React from 'react';
+import { Navigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
+
+const ProtectedRoute = ({ children }) => {
+  const { currentUser } = useAuth();
+
+  // 1. If not logged in, redirect to login
+  if (!currentUser) {
+    return <Navigate to="/login" replace />;
+  }
+
+  // 2. User is authenticated, allow access to protected page
+  return children;
+};
+
+export default ProtectedRoute;

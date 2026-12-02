@@ -1,0 +1,151 @@
+/* Container & Background Setup */
+.hero-editorial-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0c0e14;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  box-sizing: border-box;
+  font-family: 'Syne', sans-serif;
+}
+
+/* Background Video */
+.hero-bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.35;
+  mix-blend-mode: screen;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 20%, #0c0e14 90%);
+  z-index: 1;
+}
+
+/* Watermark Text Behind Subject */
+.hero-watermark-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(8rem, 20vw, 24rem);
+  line-height: 0.8;
+  color: rgba(255, 255, 255, 0.05);
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* Foreground Grid */
+.hero-content-grid {
+  position: relative;
+  z-index: 10;
+  max-width: 1400px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 0.8fr;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Typography Styles */
+.font-display {
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.font-script {
+  font-family: 'Caveat', cursive;
+}
+
+.text-yellow {
+  color: #facc15;
+}
+
+.hero-handwritten {
+  color: #facc15;
+  font-size: 2.2rem;
+  display: block;
+  transform: rotate(-3deg);
+  margin-bottom: 10px;
+}
+
+.hero-main-title {
+  font-size: 4.5rem;
+  line-height: 0.95;
+  color: #ffffff;
+  margin: 0 0 20px 0;
+  letter-spacing: -1px;
+}
+
+.hero-desc {
+  color: #a1a1aa;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 380px;
+}
+
+/* Subject Image (Centered Cutout) */
+.hero-center-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-subject-img {
+  width: 100%;
+  max-width: 440px;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(250, 204, 21, 0.15));
+}
+
+/* Right Stats Cards */
+.hero-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.stat-card {
+  border-left: 3px solid #facc15;
+  padding-left: 18px;
+}
+
+.stat-num {
+  font-size: 3.5rem;
+  color: #facc15;
+  line-height: 1;
+  display: block;
+}
+
+.stat-label {
+  color: #a1a1aa;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 6px 0 0 0;
+  font-weight: 700;
+}
+
+/* Responsive Scaling */
+@media (max-width: 1024px) {
+  .hero-content-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-right-col {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
